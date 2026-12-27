@@ -1,5 +1,5 @@
 # qPCR-Data-Analysis
-A Python-based Jupyter notebook for processing and visualizing quantitative PCR (qPCR) data exported from BioRad CFX Maestro.
+A Python-based Jupyter notebook for processing and visualizing quantitative PCR (qPCR) data exported from Bio-Rad CFX Maestro.
 
 ## Features
 - Import and process qPCR data from BioRad CFX Maestro CSV exports
