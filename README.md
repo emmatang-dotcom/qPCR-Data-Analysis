@@ -34,5 +34,6 @@ A example dataset (sample_Cqs.csv) is included. It is entirely synthetic and not
 <img width="579" height="446" alt="Screenshot 2026-12-27 at 2 17 35 AM" src="https://github.com/user-attachments/assets/c3371635-db3a-4d42-b8e7-6d838d669f7a" />
 
 ### Relative Expression Ratio Graph (Gene A to Gene B)
-<img width="544" height="439" alt="Screenshot 2026-12-27 at 2 22 05 AM" src="https://github.com/user-attachments/assets/cec56d6b-52cb-4c77-99d8-38e710ea8870" />
+<img width="568" height="457" alt="Screenshot 2026-12-27 at 2 27 11 AM" src="https://github.com/user-attachments/assets/49a473b1-e7af-46f3-aa9e-6c83b580c8a8" />
+
 
